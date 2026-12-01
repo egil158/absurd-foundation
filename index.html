@@ -21,7 +21,7 @@
 <div class="entry"><p class="case-defense">The study of methods of the reduction of data</p></div>
 <p>He also talked about specification, estimation and distribution. But what exactly are we trying to find out about the real world? None of these terms gives us an answer.</p>
 <p>When the results go wrong, the story can always change: it was only an association, the assumptions were wrong, the model was wrong, the population was different. If we never say what the method is supposed to do, there is no end to the excuses.</p>
-<div class="note"><p><strong>In his own potato experiment, Fisher was asking about cause and effect.</strong> Yet he answered those questions with a different kind of number. The switch was there from the beginning.</p></div>
+<div class="note"><p><strong>Yet in his own examples, Fisher was not asking about any of these abstract statistical concepts. He was asking about cause and effect.</strong> For example, how much more would a particular crop yield if fertilizer were added? That change in yield is the effect.</p></div>
 <p class="source">Source: <a href="https://psychclassics.yorku.ca/Fisher/Methods/chap1.htm">Fisher (1925), Chapter I, §§1–2</a>.</p>
 </section>
 <section id="potatoes" aria-labelledby="potatoes-title">
@@ -35,11 +35,12 @@
 <tr><td>Potash</td><td class="num">0.3427</td><td>The effect was small. The plants already had enough potash.</td></tr>
 </tbody></table></div>
 <h3>What was the question, and what would answer it?</h3>
+<p class="small">Each term in parentheses is the weight of potatoes harvested per plant (lb/plant).</p>
 <div class="table-wrap"><table><thead><tr><th>Type of question</th><th>Question</th><th>Actual quantity</th><th>Expected answer format</th><th class="num">Fisher's z (unitless)</th></tr></thead><tbody>
-<tr><td>Cause and effect</td><td>How much more or less would we harvest if we planted a different kind of potato?</td><td>Change in yield when planting B instead of A.</td><td><strong style="white-space:nowrap">X lb/plant</strong></td><td class="num">≈ 0.85</td></tr>
-<tr><td>Cause and effect</td><td>How much more or less would we harvest if we planted in a different patch of land?</td><td>Change in yield when growing the same variety with the same treatment on patch B instead of A.</td><td><strong style="white-space:nowrap">X lb/plant</strong></td><td class="num">0.7316</td></tr>
-<tr><td>Cause and effect</td><td>How much more does fertilizer help one kind of potato than another?</td><td>Difference between the two varieties' changes in yield.</td><td><strong style="white-space:nowrap">X lb/plant</strong></td><td class="num">0.2623</td></tr>
-<tr><td>Cause and effect</td><td>How much more or less would we harvest if we added potash?</td><td>Change in yield when adding potash.</td><td><strong style="white-space:nowrap">X lb/plant</strong></td><td class="num">0.3427</td></tr>
+<tr><td>Cause and effect</td><td>How many more or fewer pounds of potatoes would each plant produce if we planted kind B instead of kind A?</td><td>(Kind B) − (Kind A)</td><td><strong style="white-space:nowrap">X lb/plant</strong></td><td class="num">≈ 0.85</td></tr>
+<tr><td>Cause and effect</td><td>How many more or fewer pounds of potatoes would each plant produce on patch B instead of patch A?</td><td>(Patch B) − (Patch A)<br><span class="small">Same kind of potato and fertilizer.</span></td><td><strong style="white-space:nowrap">X lb/plant</strong></td><td class="num">0.7316</td></tr>
+<tr><td>Cause and effect</td><td>How much more does adding fertilizer increase the weight of potatoes harvested per plant for kind B than for kind A?</td><td>[(B with fertilizer) − (B without fertilizer)] − [(A with fertilizer) − (A without fertilizer)]</td><td><strong style="white-space:nowrap">X lb/plant</strong></td><td class="num">0.2623</td></tr>
+<tr><td>Cause and effect</td><td>How many more or fewer pounds of potatoes would each plant produce if we added potassium fertilizer?</td><td>(With potassium fertilizer) − (Without potassium fertilizer)</td><td><strong style="white-space:nowrap">X lb/plant</strong></td><td class="num">0.3427</td></tr>
 </tbody></table></div>
 <p>You can count potatoes, count them per square meter, or weigh them. Fisher measured pounds per plant. But he even came up with a new number of his own: z. All four z values are unitless.</p>
 <div class="note"><p><strong>There is no such thing as A affecting B by some arbitrary, unitless statistical number.</strong> Ask how much more you would harvest. The answer? 0.85. Very significant.</p></div>
