@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="What Fisher said statistics was for, how he answered questions about potatoes, and where the same math can lead.">
+  <title>Absurd Foundations</title>
+  <style>
+    :root{color-scheme:light;--ink:#202630;--muted:#5d6672;--line:#e4e7eb;--active:#173b64}
+    *{box-sizing:border-box}body{margin:0;background:#fff;color:var(--ink);font:1rem/1.5 system-ui,sans-serif}main{max-width:1120px;margin:auto;padding:40px 24px 42px}header{border-bottom:1px solid var(--line);padding-bottom:20px}h1{font:700 clamp(2.2rem,5vw,3.3rem)/1.1 Georgia,serif;letter-spacing:-.045em;margin:0 0 10px}header p{margin:0;color:var(--muted)}header .subtitle{font-size:1.2rem;color:var(--ink);margin-bottom:4px}.categories{display:flex;flex-wrap:wrap;gap:7px;margin:22px 0 30px}.categories a{font:inherit;font-size:.875rem;color:inherit;background:#fff;border:1px solid #cdd3db;border-radius:5px;padding:7px 11px;cursor:pointer}.categories a{text-decoration:none}.categories a:hover{border-color:var(--active);color:var(--active)}a{color:var(--active);text-underline-offset:3px}section{margin:0 0 40px;scroll-margin-top:18px}.section{display:flex;align-items:baseline;flex-wrap:wrap;justify-content:space-between;gap:4px 12px;padding-bottom:8px;border-bottom:2px solid #23364a;margin-bottom:15px}h2{font-size:1.25rem;margin:0}h3{font-size:1rem;margin:22px 0 8px}p{margin:10px 0}.intro{max-width:860px;margin:0 0 18px}.muted,.source,.small{color:var(--muted);font-size:.875rem}.entry{display:grid;grid-template-columns:minmax(0,1fr) minmax(145px,28%);gap:6px 24px;align-items:baseline;padding:13px 0;border-bottom:1px solid var(--line)}.case-defense{margin:0;color:var(--active);font-weight:650}.case-response{margin:4px 0 0}.note{padding:14px 16px;margin:16px 0;border-left:3px solid var(--active);background:#f3f6fa}.note p{margin:0}.note p+p{margin-top:8px}.table-wrap{overflow-x:auto;margin:12px 0 18px}table{border-collapse:collapse;width:100%;font-size:.93rem}th,td{text-align:left;vertical-align:top;padding:10px 10px;border-bottom:1px solid var(--line)}th{font-weight:650;color:var(--active);background:#f7f8fa}td.num,th.num{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}.equation{font:1.17rem/1.7 Georgia,serif;text-align:center;background:#f7f8fa;padding:16px 10px;margin:12px 0;overflow-x:auto}.flow{display:flex;flex-wrap:wrap;gap:7px;align-items:center;margin:15px 0}.flow span{padding:8px 10px;border:1px solid var(--line);border-radius:4px}.flow b{color:var(--muted);font-weight:400}.sources p{margin:8px 0}:focus-visible{outline:2px solid #1e6db4;outline-offset:3px}@media(max-width:640px){main{padding:26px 16px 32px}.entry{grid-template-columns:1fr;gap:4px}.categories,.categories a{padding-inline:8px}th,td{padding:8px}.flow{gap:5px}}
+  </style>
+</head>
+<body><main>
+<header><h1>Absurd Foundations</h1><p class="subtitle">What was statistics supposed to do?</p><p>R. A. Fisher · <i>Statistical Methods for Research Workers</i> (1925)</p></header>
+<nav class="categories" aria-label="Sections"><a href="#target">1. What Is the Goal?</a><a href="#potatoes">2. Fisher's Potato Experiment</a><a href="#same-code">3. The Same Math</a></nav>
+<section id="target" aria-labelledby="target-title">
+<div class="section"><h2 id="target-title">1. What Was Statistics Supposed to Do?</h2><span class="small">Chapter I · 1925</span></div>
+<p>Fisher said statistics was about:</p>
+<div class="entry"><p class="case-defense">The study of populations</p></div>
+<div class="entry"><p class="case-defense">The study of variation</p></div>
+<div class="entry"><p class="case-defense">The study of methods of the reduction of data</p></div>
+<p>He also talked about specification, estimation and distribution. But what exactly are we trying to find out about the real world? None of these terms gives us an answer.</p>
+<p>When the results go wrong, the story can always change: it was only an association, the assumptions were wrong, the model was wrong, the population was different. If we never say what the method is supposed to do, there is no end to the excuses.</p>
+<div class="note"><p><strong>In his own potato experiment, Fisher was asking about cause and effect.</strong> Yet he answered those questions with a different kind of number. The switch was there from the beginning.</p></div>
+<p class="source">Source: <a href="https://psychclassics.yorku.ca/Fisher/Methods/chap1.htm">Fisher (1925), Chapter I, §§1–2</a>.</p>
+</section>
+<section id="potatoes" aria-labelledby="potatoes-title">
+<div class="section"><h2 id="potatoes-title">2. Fisher's Own Agricultural Example</h2><span class="small">Chapter VII · Example 41</span></div>
+<p>Fisher measured potato yields for 12 varieties across 36 patches of land, with three fertilizer treatments.</p>
+<h3>What Fisher claimed</h3>
+<div class="table-wrap"><table><thead><tr><th>Factor</th><th class="num">Fisher's z (unitless)</th><th>Fisher's conclusion</th></tr></thead><tbody>
+<tr><td>Potato variety</td><td class="num">≈ 0.85</td><td>The effect of variety was very significant.</td></tr>
+<tr><td>Land patches</td><td class="num">0.7316</td><td>The evidence of unequal fertility was unmistakable.</td></tr>
+<tr><td>Variety and fertilizer</td><td class="num">0.2623</td><td>There was no significant difference in fertilizer response between varieties.</td></tr>
+<tr><td>Potash</td><td class="num">0.3427</td><td>The effect was small. The plants already had enough potash.</td></tr>
+</tbody></table></div>
+<h3>What was the question, and what would answer it?</h3>
+<div class="table-wrap"><table><thead><tr><th>Type of question</th><th>Question</th><th>Actual quantity</th><th>Expected answer format</th><th class="num">Fisher's z (unitless)</th></tr></thead><tbody>
+<tr><td>Cause and effect</td><td>How much more or less would we harvest if we planted a different kind of potato?</td><td>Change in yield when planting B instead of A.</td><td><strong style="white-space:nowrap">X lb/plant</strong></td><td class="num">≈ 0.85</td></tr>
+<tr><td>Cause and effect</td><td>How much more or less would we harvest if we planted in a different patch of land?</td><td>Change in yield when growing the same variety with the same treatment on patch B instead of A.</td><td><strong style="white-space:nowrap">X lb/plant</strong></td><td class="num">0.7316</td></tr>
+<tr><td>Cause and effect</td><td>How much more does fertilizer help one kind of potato than another?</td><td>Difference between the two varieties' changes in yield.</td><td><strong style="white-space:nowrap">X lb/plant</strong></td><td class="num">0.2623</td></tr>
+<tr><td>Cause and effect</td><td>How much more or less would we harvest if we added potash?</td><td>Change in yield when adding potash.</td><td><strong style="white-space:nowrap">X lb/plant</strong></td><td class="num">0.3427</td></tr>
+</tbody></table></div>
+<p>You can count potatoes, count them per square meter, or weigh them. Fisher measured pounds per plant. But he even came up with a new number of his own: z. All four z values are unitless.</p>
+<div class="note"><p><strong>There is no such thing as A affecting B by some arbitrary, unitless statistical number.</strong> Ask how much more you would harvest. The answer? 0.85. Very significant.</p></div>
+<p>Fisher also gave geometric quantities new names. Squared lengths became “variation due to” a cause or “experimental error.” The names changed. The math did not.</p>
+<p class="source">Source: <a href="https://psychclassics.yorku.ca/Fisher/Methods/chap7.htm">Fisher (1925), Chapter VII, §38 and Example 41, pp. 203–209</a>.</p>
+</section>
+<section id="same-code" aria-labelledby="same-code-title">
+<div class="section"><h2 id="same-code-title">3. The Same Calculation Works on Unrelated Things</h2></div>
+<p>Fisher and other early statisticians developed their methods in specific real-world settings. In Fisher’s potato experiment, no matter which variety or fertilizer comes out on top, the result will not sound particularly absurd. At most, people might question its accuracy.</p>
+<p>What they overlooked was that geometry in data space is not constrained by the properties or mechanisms of the real world. There are infinitely many geometric quantities one can construct from data, and the same mathematical operations can be applied to completely unrelated things.</p>
+<p>You can end up with:</p>
+<div class="entry"><p class="case-defense">A gene for liking boba tea</p></div>
+<div class="entry"><p class="case-defense">A brain region that predicts whether you will see a hot girl tomorrow</p></div>
+<div class="entry"><p class="case-defense">People who like dancing to K-pop are more likely to smoke</p></div>
+<div class="note"><p><strong>Geometry in data space has infinitely many degrees of freedom.</strong> You can make up infinitely many geometric quantities from the data. The same math can be run on numbers that stand for completely different things.</p></div>
+</section>
+</main>
+</body></html>
