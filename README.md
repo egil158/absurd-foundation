@@ -1,5 +1,10 @@
-# Fisher and the Foundations of Statistics
+# Absurd Foundations
 
-A standalone GitHub Pages site. Open `index.html` locally or put it in the root of a new repository and enable GitHub Pages from `main` / root. No dependencies or build step required.
+A standalone, two-page GitHub Pages site.
 
-The historical references are linked inline. The demonstration uses synthetic data, not the historical potato observations.
+- `index.html` — Fisher’s Foundations (the original three sections).
+- `eugenics.html` — Statistics and Eugenics, with historical references and modern mathematical counterparts.
+
+Place both HTML files in the root of the repository. Open `index.html` locally or enable GitHub Pages from `main` / root. No dependencies or build step required. Both pages link to one another.
+
+Historical references are linked inline. The modern code snippets are illustrative operations, not reproductions of the historical datasets or analyses.

@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="The mathematical foundations of statistics, from heredity and eugenics to Fisher’s statistical methods.">
+  <title>Statistics and Eugenics · Absurd Foundations</title>
+  <style>
+    :root{color-scheme:light;--ink:#202630;--muted:#5d6672;--line:#e4e7eb;--active:#173b64}
+    *{box-sizing:border-box}body{margin:0;background:#fff;color:var(--ink);font:1rem/1.5 system-ui,sans-serif}main{max-width:1120px;margin:auto;padding:40px 24px 42px}header{border-bottom:1px solid var(--line);padding-bottom:20px}h1{font:700 clamp(2.2rem,5vw,3.3rem)/1.1 Georgia,serif;letter-spacing:-.045em;margin:0 0 10px}header p{margin:0;color:var(--muted)}header .subtitle{font-size:1.2rem;color:var(--ink);margin-bottom:4px}.categories{display:flex;flex-wrap:wrap;gap:7px;margin:22px 0 30px}.categories a{font:inherit;font-size:.875rem;color:inherit;background:#fff;border:1px solid #cdd3db;border-radius:5px;padding:7px 11px;cursor:pointer}.categories a{text-decoration:none}.categories a:hover{border-color:var(--active);color:var(--active)}a{color:var(--active);text-underline-offset:3px}section{margin:0 0 40px;scroll-margin-top:18px}.section{display:flex;align-items:baseline;flex-wrap:wrap;justify-content:space-between;gap:4px 12px;padding-bottom:8px;border-bottom:2px solid #23364a;margin-bottom:15px}h2{font-size:1.25rem;margin:0}h3{font-size:1rem;margin:22px 0 8px}p{margin:10px 0}.intro{max-width:860px;margin:0 0 18px}.muted,.source,.small{color:var(--muted);font-size:.875rem}.entry{display:grid;grid-template-columns:minmax(0,1fr) minmax(145px,28%);gap:6px 24px;align-items:baseline;padding:13px 0;border-bottom:1px solid var(--line)}.case-defense{margin:0;color:var(--active);font-weight:650}.case-response{margin:4px 0 0}.note{padding:14px 16px;margin:16px 0;border-left:3px solid var(--active);background:#f3f6fa}.note p{margin:0}.note p+p{margin-top:8px}.table-wrap{overflow-x:auto;margin:12px 0 18px}table{border-collapse:collapse;width:100%;font-size:.93rem}th,td{text-align:left;vertical-align:top;padding:10px 10px;border-bottom:1px solid var(--line)}th{font-weight:650;color:var(--active);background:#f7f8fa}td.num,th.num{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}.flow{display:flex;flex-wrap:wrap;gap:7px;align-items:center;margin:15px 0}.flow span{padding:8px 10px;border:1px solid var(--line);border-radius:4px}.flow b{color:var(--muted);font-weight:400}.sources p{margin:8px 0}:focus-visible{outline:2px solid #1e6db4;outline-offset:3px}@media(max-width:640px){main{padding:26px 16px 32px}.entry{grid-template-columns:1fr;gap:4px}.categories,.categories a{padding-inline:8px}th,td{padding:8px}.flow{gap:5px}}
+  
+    .categories a[aria-current="page"]{background:var(--active);border-color:var(--active);color:#fff;font-weight:650}.page-title{margin:0 0 5px;font:700 1.6rem/1.2 Georgia,serif}.page-intro{margin:0 0 26px}.page-intro p{margin:4px 0;color:var(--muted)}.sources{margin-top:32px}.categories{margin-bottom:24px}.application-title{font-size:.95rem;color:var(--active);margin:16px 0 5px}#methods td:first-child{width:27%}.method-card{border:1px solid #cdd3db;border-radius:9px;padding:22px 24px;margin:0 0 20px;background:#fff}.method-card h3{margin:0 0 4px;font-size:1.3rem;color:var(--ink)}.method-meta{color:var(--muted);font-size:.88rem;margin:0 0 16px}.method-card .table-wrap{margin-bottom:0}.method-card .table-wrap tr:last-child td{border-bottom:0}.method-card h4{margin-top:18px}.method-nav{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 18px}.method-nav a{border:1px solid #cdd3db;border-radius:5px;padding:6px 12px;text-decoration:none;font-size:.9rem}.method-nav a:hover{border-color:var(--active)}.method-card{scroll-margin-top:18px}@media(max-width:640px){.method-card{padding:16px 12px}.method-card h3{font-size:1.15rem}}
+  </style>
+</head>
+<body><main>
+<header><h1>Absurd Foundations</h1><p class="subtitle">What was statistics built to do, and what was it actually doing?</p><p>Francis Galton · Karl Pearson · R. A. Fisher</p></header>
+<nav class="categories" aria-label="Pages"><a href="index.html">1. Fisher’s Foundations</a><a href="eugenics.html" aria-current="page">2. Statistics and Eugenics</a></nav>
+<div class="page-intro"><h2 class="page-title">Statistics and Eugenics</h2><p>The same core statistical methods, a century later.</p></div>
+<section id="history" aria-labelledby="history-title">
+<div class="section"><h2 id="history-title">1. Was It Just an Ethical Problem?</h2></div>
+<p>A familiar response from statisticians is that eugenics was an ethical problem, not a problem with statistics. But have they actually looked at the statistical methods used in eugenic research before making that claim?</p>
+<p>Eugenics was one of the driving forces behind the development of modern statistics. As <a href="https://www.ucl.ac.uk/mathematical-physical-sciences/statistics/about-us/our-history">UCL’s Department of Statistical Science</a> documents, <i>Biometrika</i> was founded in 1901 in part to establish a scientific basis for eugenics.</p>
+<p>We do not need to go through the entire history of eugenics. A few representative examples are enough to see that the core mathematical operations are still used today.</p>
+</section>
+<section id="methods" aria-labelledby="methods-title">
+<div class="section"><h2 id="methods-title">2. The Same Statistical Methods, Then and Now</h2></div>
+<nav class="method-nav" aria-label="Statistical methods"><a href="#regression">Regression</a><a href="#correlation">Correlation</a><a href="#anova">Analysis of Variance (ANOVA)</a><a href="#covariance">Covariance</a><a href="#chi-square">Significance Testing</a></nav>
+<article class="method-card" id="regression" aria-labelledby="regression-title">
+<h3 id="regression-title">Regression</h3>
+<p class="method-meta">Francis Galton · 1886</p>
+<p>Galton studied the heights of parents and their children. He reported a regression slope of about two-thirds and presented it as a law of hereditary stature.</p>
+<div class="note"><p><strong>Linear regression fits a line to the data. Its slope is a geometric quantity, not a mechanism in the real world.</strong> Given data A and data B, the slope itself does not tell us whether A causes B or what effect changing A would have on B.</p></div>
+<p class="source"><a href="https://www.york.ac.uk/depts/maths/histstat/galton_reg.htm">Galton (1886), <i>Regression towards Mediocrity in Hereditary Stature</i></a>.</p>
+<h4 class="application-title">Where it is used today</h4>
+<div class="table-wrap"><table><thead><tr><th>Field</th><th>Typical research task</th></tr></thead><tbody>
+<tr><td>Economics</td><td>Estimating the effects of education on wages, or of government policies on economic growth.</td></tr>
+<tr><td>Finance</td><td>Relating economic indicators, investor sentiment or public events to stock returns.</td></tr>
+<tr><td>Psychology</td><td>Relating personality, childhood experiences or social conditions to later behavior.</td></tr>
+<tr><td>Neuroscience</td><td>Relating brain activity to stimuli, cognitive tasks or behavioral measurements.</td></tr>
+<tr><td>Genetics &amp; medicine</td><td>Relating genetic variants, diet or other exposures to disease risk, using linear or other regression models.</td></tr>
+<tr><td>Political science</td><td>Estimating the effects of media exposure, economic conditions or demographics on voting behavior.</td></tr>
+</tbody></table></div>
+</article>
+<article class="method-card" id="correlation" aria-labelledby="correlation-title">
+<h3 id="correlation-title">Correlation</h3>
+<p class="method-meta">Francis Galton &amp; Karl Pearson · 1880s–1904</p>
+<p>Pearson used correlations between relatives to argue that mental and moral characteristics were inherited to a similar degree as physical characteristics. In 1902, he reported mean correlations of 0.5161 for three mental characteristics and 0.5179 for four physical and health characteristics among brothers.</p>
+<div class="note"><p><strong>Correlation is just a cosine.</strong> For Pearson correlation, this is the cosine of the angle between the centered data vectors. What does an angle of 75° or 84° actually mean in the real world? The calculation itself does not tell us.</p></div>
+<p class="source"><a href="https://doi.org/10.1098/rsta.1896.0007">Pearson (1896), <i>Regression, Heredity, and Panmixia</i></a>; <a href="https://doi.org/10.1038/065245e0">Pearson (1902), <i>The Inheritance of Mental Characters</i></a>; <a href="https://doi.org/10.1093/biomet/3.2-3.131">Pearson (1904), <i>On the Inheritance of the Mental and Moral Characters in Man</i></a>. Pearson also used correlation methods for categorized traits; not all of these historical coefficients were ordinary product-moment correlations.</p>
+<h4 class="application-title">Where it is used today</h4>
+<div class="table-wrap"><table><thead><tr><th>Field</th><th>Typical research task</th></tr></thead><tbody>
+<tr><td>Psychology</td><td>Relating questionnaire scores, personality traits, intelligence and behavior.</td></tr>
+<tr><td>Neuroscience</td><td>Relating brain activity or structure to behavior, and relating activity in different brain regions to one another.</td></tr>
+<tr><td>Genetics</td><td>Relating traits among relatives or comparing measurements of genetic and behavioral characteristics.</td></tr>
+<tr><td>Medicine</td><td>Relating biomarkers, lifestyle measurements and health outcomes.</td></tr>
+<tr><td>Economics &amp; finance</td><td>Relating economic indicators to one another or measuring how asset returns move together.</td></tr>
+<tr><td>Political science</td><td>Relating political attitudes, demographic characteristics and social behavior.</td></tr>
+</tbody></table></div>
+</article>
+<article class="method-card" id="anova" aria-labelledby="anova-title">
+<h3 id="anova-title">Analysis of Variance (ANOVA)</h3>
+<p class="method-meta">R. A. Fisher · 1918–1937</p>
+<p>ANOVA has its roots in Fisher’s research on human heredity. In 1918, he introduced variance and developed a way to partition it into components attributed to different sources.</p>
+<p>In January 1919, Fisher published <a href="https://doi.org/10.1093/ije/dyw315"><i>The Causes of Human Variability</i></a> in <i>The Eugenics Review</i>. He used correlations between relatives to discuss how much variation in human height could be attributed to heredity and environment. With a father–offspring correlation of about 0.51, he attributed 26% of the variance to the father’s stature.</p>
+<p>Fisher explicitly presented the analysis of variability as a contribution of statistics to eugenics. He later developed ANOVA for agricultural experiments, including the potato example on the <a href="index.html#potatoes">Fisher’s Foundations</a> page. In 1937, Fisher and Gray published <a href="https://doi.org/10.1111/j.1469-1809.1937.tb02162.x"><i>Inheritance in Man: Boas’s Data Studied by the Method of Analysis of Variance</i></a> in <i>Annals of Eugenics</i>, applying ANOVA directly to human inheritance data.</p>
+<div class="note"><p><strong>ANOVA is a special case of linear regression and has the same fundamental problem.</strong> Fitting a linear model is a geometric operation on the data, not a mechanism in the real world.</p></div>
+<p class="source"><a href="https://www.cambridge.org/core/journals/earth-and-environmental-science-transactions-of-royal-society-of-edinburgh/article/abs/xvthe-correlation-between-relatives-on-the-supposition-of-mendelian-inheritance/A60675052E0FB78C561F66C670BC75DE">Fisher (1918), <i>The Correlation between Relatives on the Supposition of Mendelian Inheritance</i></a>; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC2942138/">Fisher (1919), <i>The Causes of Human Variability</i>, The Eugenics Review</a>; <a href="https://academic.oup.com/jrssig/article/15/4/20/7029350">A Century of Variance (2018)</a>; <a href="https://psychclassics.yorku.ca/Fisher/Methods/chap7.htm">Fisher (1925), <i>Statistical Methods for Research Workers</i>, Chapter VII</a>; <a href="https://doi.org/10.1080/26939169.2023.2224407">Teaching the Difficult Past of Statistics to Improve the Future (2023)</a>.</p>
+<h4 class="application-title">Where it is used today</h4>
+<div class="table-wrap"><table><thead><tr><th>Field</th><th>Typical research task</th></tr></thead><tbody>
+<tr><td>Psychology</td><td>Comparing memory, decisions, attitudes or behavior across experimental conditions.</td></tr>
+<tr><td>Neuroscience</td><td>Comparing measured brain responses across stimuli, cognitive tasks or groups of participants.</td></tr>
+<tr><td>Medicine</td><td>Comparing measured health outcomes across treatments, dosage groups or time points.</td></tr>
+<tr><td>Genetics</td><td>Comparing traits across genetic groups and partitioning variation in quantitative genetic studies.</td></tr>
+<tr><td>Economics &amp; marketing</td><td>Comparing decisions across experimental incentives, prices or advertising conditions.</td></tr>
+<tr><td>Agriculture</td><td>Comparing crop yields across fertilizers, crop varieties and growing conditions.</td></tr>
+</tbody></table></div>
+</article>
+<article class="method-card" id="covariance" aria-labelledby="covariance-title">
+<h3 id="covariance-title">Covariance</h3>
+<p class="method-meta">Galton–Pearson research tradition · 1890s</p>
+<p>In his 1896 work on regression and heredity, Pearson used the product-moment of deviations from the mean to calculate regression and correlation coefficients. These calculations were used to study how traits varied together among relatives.</p>
+<div class="note"><p><strong>Covariance is a scaled inner product between two centered data vectors.</strong> It is a geometric operation on the data, not a mechanism in the real world. Both correlation and simple linear regression are built from this same operation.</p></div>
+<p class="source"><a href="https://doi.org/10.1098/rsta.1896.0007">Pearson (1896), <i>Regression, Heredity, and Panmixia</i></a>; <a href="https://doi.org/10.1080/10691898.2001.11910537">Stanton (2001), <i>Galton, Pearson, and the Peas</i></a>.</p>
+<h4 class="application-title">Where it is used today</h4>
+<div class="table-wrap"><table><thead><tr><th>Field</th><th>Typical research task</th></tr></thead><tbody>
+<tr><td>Finance</td><td>Constructing covariance matrices of asset returns to estimate portfolio risk.</td></tr>
+<tr><td>Genetics</td><td>Estimating genetic covariance between traits from measurements of related individuals.</td></tr>
+<tr><td>Neuroscience</td><td>Measuring how activity in different brain regions varies together.</td></tr>
+<tr><td>Psychology</td><td>Constructing covariance matrices of questionnaire scores for factor analysis.</td></tr>
+<tr><td>Economics</td><td>Measuring joint variation in economic indicators and building multivariate models.</td></tr>
+</tbody></table></div>
+</article>
+<article class="method-card" id="chi-square" aria-labelledby="chi-square-title">
+<h3 id="chi-square-title">Significance Testing</h3>
+<p class="method-meta">Karl Pearson · 1900–1913</p>
+<p>Pearson introduced the chi-square goodness-of-fit test in 1900. It was soon used in the biometric school’s work on heredity. In 1902, W. F. R. Weldon applied it to Mendel’s pea data in the debate over Mendelian inheritance. In 1913, Pearson himself used the chi-square statistic to assess significance in a study on eugenics.</p>
+<div class="note"><p><strong>With the test design fixed, common significance tests have two inputs: a data-dependent coefficient and the sample size. Once the coefficient is fixed, the sample size is the only remaining variable. The calculation is just sample size scaling.</strong></p></div>
+<p class="source"><a href="https://doi.org/10.1080/14786440009463897">Pearson (1900), <i>On the Criterion ...</i></a>; <a href="https://doi.org/10.1093/biomet/1.2.228">Weldon (1902), <i>Mendel’s Laws of Alternative Inheritance in Peas</i></a>; <a href="https://www.nature.com/articles/s41437-022-00526-0">Historical review of Mendel’s work (2022)</a>; <a href="https://academic.oup.com/biomet/article-abstract/79/3/563/241029"><i>Karl Pearson and quasi-independence</i> (1992), on Pearson’s 1913 eugenics study</a>.</p>
+<h4 class="application-title">Where it is used today</h4>
+<div class="table-wrap"><table><thead><tr><th>Field</th><th>Typical research task</th></tr></thead><tbody>
+<tr><td>Medicine</td><td>Testing differences in disease or recovery rates between groups.</td></tr>
+<tr><td>Genetics</td><td>Testing genotype frequencies against expected frequencies or comparing variants between cases and controls.</td></tr>
+<tr><td>Psychology</td><td>Testing whether categorical responses differ across experimental conditions.</td></tr>
+<tr><td>Political science</td><td>Testing relationships between voting choices and demographic categories.</td></tr>
+<tr><td>Sociology</td><td>Testing relationships between education, employment and other categorical variables.</td></tr>
+</tbody></table></div>
+</article>
+<p class="source">Examples of contemporary methods in <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6300498/">psychology</a>, <a href="https://doi.org/10.1002/cpz1.719">neuroscience</a> and <a href="https://www.ncbi.nlm.nih.gov/books/NBK557882/">medicine</a>. The tasks above are illustrative uses, not claims that the calculations establish the stated effects.</p>
+</section>
+<section id="failures" aria-labelledby="failures-title">
+<div class="section"><h2 id="failures-title">3. A Century Later</h2></div>
+<p>These methods are still used across scientific disciplines that now face serious empirical problems. We have questionable experiments, absurd published findings and large-scale failures to reproduce results. See <a href="https://egil158.github.io/absurd-science/">Absurd Science</a> for concrete examples across psychology, neuroscience, political science, medicine and economics.</p>
+<p class="source">Large-scale empirical evidence: <a href="https://doi.org/10.1126/science.aac4716">Psychology (2015)</a>; <a href="https://doi.org/10.1126/science.aaf0918">Economics (2016)</a>; <a href="https://doi.org/10.1176/appi.ajp.2018.18070881">Psychiatric genetics (2019)</a>; <a href="https://www.nature.com/articles/s41586-022-04492-9">Neuroscience (2022)</a>; <a href="https://www.nature.com/articles/s41586-025-10078-y">Social and behavioral sciences (2026)</a>.</p>
+<div class="note"><p><strong>A hundred years ago, it was eugenics. Today, we have large-scale empirical failures across scientific disciplines. The core mathematical operations are still in use.</strong></p><p>Statisticians often dismiss eugenics as an ethical problem rather than a mathematical one, without even examining what statistical methods were used in eugenics or what those methods actually compute.</p></div>
+</section>
+</main>
+</body></html>
